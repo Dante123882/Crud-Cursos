@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Agregar Curso</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .dashboard-container { max-width: 600px; margin: 40px auto; padding: 30px; border: 1px solid #d1d7dc; border-radius: 8px; }
+    .form-group { margin-bottom: 15px; }
+    .form-group label { display: block; font-weight: bold; margin-bottom: 5px; }
+    .form-group input, .form-group textarea { width: 100%; padding: 10px; border: 1px solid #1c1d1f; border-radius: 4px; font-family: inherit; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Panel de Instructor</div>
+    <div class="nav-actions">
+      <a href="index.html" class="btn-login">Ver tienda</a>
+      <button id="btnCerrarSesion" class="btn-register" style="background: #d93025; border-color: #d93025; cursor: pointer;">Cerrar Sesión</button>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+    <h2>Publicar un nuevo curso</h2>
+    <form id="formCurso">
+      <div class="form-group">
+        <label>Título del Curso</label>
+        <input type="text" id="titulo" placeholder="Ej. React desde Cero" required>
+      </div>
+      <div class="form-group">
+        <label>Descripción corta</label>
+        <textarea id="descripcion" rows="3" placeholder="¿Qué aprenderán los estudiantes?" required></textarea>
+      </div>
+      <div class="form-group">
+        <label>Autor / Instructor</label>
+        <input type="text" id="autor" required>
+      </div>
+      <div class="form-group">
+        <label>Precio (MXN)</label>
+        <input type="number" step="0.01" id="precio" placeholder="299.99" required>
+      </div>
+      <div class="form-group">
+        <label>URL de la imagen de portada</label>
+        <input type="url" id="imagen_url" placeholder="https://..." required>
+      </div>
+      
+      <button type="submit" class="btn-primary" style="margin-top: 10px;">Guardar Curso</button>
+    </form>
+    </form>
+    
+    <hr style="margin: 40px 0; border: 1px solid #d1d7dc;">
+
+    <h2>Cursos Publicados</h2>
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; text-align: left; border-collapse: collapse; margin-bottom: 30px;">
+        <thead style="background: #f7f9fa; border-bottom: 2px solid #1c1d1f;">
+          <tr>
+            <th style="padding: 10px;">Título</th>
+            <th style="padding: 10px;">Precio</th>
+            <th style="padding: 10px;">Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-cursos">
+          </tbody>
+      </table>
+    </div>
+
+    <h2>Usuarios Registrados</h2>
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; text-align: left; border-collapse: collapse;">
+        <thead style="background: #f7f9fa; border-bottom: 2px solid #1c1d1f;">
+          <tr>
+            <th style="padding: 10px;">Correo</th>
+            <th style="padding: 10px;">Rol</th>
+            <th style="padding: 10px;">Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-usuarios">
+          </tbody>
+      </table>
+    </div>
+  </main>
+  </main>
+
+  <script src="js/dashboard.js"></script>
+  <div id="modal-confirm" class="modal-overlay hidden">
+    <div class="modal-card">
+      <h3>¿Estás seguro?</h3>
+      <p id="modal-texto">Esta acción no se puede deshacer.</p>
+      <div class="modal-actions">
+        <button id="btn-cancelar" class="btn-cancelar-modal">Cancelar</button>
+        <button id="btn-confirmar" class="btn-confirmar-modal">Sí, continuar</button>
+      </div>
+    </div>
+  </div>
+  
+  <div id="toast-container"></div>
+</body>
+</html>

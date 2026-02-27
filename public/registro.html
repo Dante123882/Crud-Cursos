@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regístrate y comienza a aprender</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .login-container { max-width: 400px; margin: 80px auto; padding: 30px; border: 1px solid #d1d7dc; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); text-align: center; }
+    .form-group { margin-bottom: 15px; text-align: left; }
+    .form-group label { display: block; font-weight: bold; margin-bottom: 5px; }
+    .form-group input { width: 100%; padding: 12px; border: 1px solid #1c1d1f; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MisCursos</div>
+    <a href="index.html" class="btn-login">Volver al Inicio</a>
+  </header>
+
+  <main class="login-container">
+    <h2 style="margin-top: 0;">Regístrate</h2>
+    <p style="color: #6a6f73; margin-bottom: 20px;">Únete y desarrolla habilidades demandadas hoy mismo.</p>
+    
+    <form id="formRegistro">
+      <div class="form-group">
+        <label>Correo electrónico</label>
+        <input type="email" id="correo" placeholder="ejemplo@correo.com" required>
+      </div>
+      <div class="form-group">
+        <label>Contraseña</label>
+        <input type="password" id="password" placeholder="Mínimo 6 caracteres" required>
+      </div>
+      <button type="submit" class="btn-primary" style="background: #1c1d1f;">Crear cuenta</button>
+    </form>
+    
+    <p style="margin-top: 20px; font-size: 0.9rem;">
+      ¿Ya tienes una cuenta? <a href="login.html" style="color: #a435f0; font-weight: bold; text-decoration: none;">Inicia sesión</a>
+    </p>
+  </main>
+
+  <script src="js/registro.js"></script>
+</body>
+</html>

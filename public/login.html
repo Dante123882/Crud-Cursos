@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión - Admin</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Pequeños ajustes rápidos para centrar el login */
+    .login-container { max-width: 400px; margin: 80px auto; padding: 30px; border: 1px solid #d1d7dc; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); text-align: center; }
+    .form-group { margin-bottom: 15px; text-align: left; }
+    .form-group label { display: block; font-weight: bold; margin-bottom: 5px; }
+    .form-group input { width: 100%; padding: 12px; border: 1px solid #1c1d1f; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MisCursos <span style="color: #6a6f73; font-size: 1rem;">| Panel Admin</span></div>
+    <a href="index.html" class="btn-login">Volver al Inicio</a>
+  </header>
+
+  <main class="login-container">
+    <h2 style="margin-top: 0;">Iniciar sesión en tu cuenta</h2>
+    <form id="formLogin">
+      <div class="form-group">
+        <label>Correo electrónico</label>
+        <input type="email" id="correo" required value="administrador@cursos.com"> </div>
+      <div class="form-group">
+        <label>Contraseña</label>
+        <input type="password" id="password" required value="12345">
+      </div>
+      <button type="submit" class="btn-primary">Iniciar sesión</button>
+    </form>
+  </main>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
